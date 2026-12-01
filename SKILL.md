@@ -23,7 +23,7 @@ Arquivos (`$S` = pasta `scripts` desta skill):
   do material. Funciona mal com perspectiva forte, reflexos ou resolução baixa; avise o usuário.
 
 ### 2. Decidir nome, tipo e tamanho real
-- `--nome` vira o nome do material (`IM_<nome>`). `--tipo` (padrão `auto`, deduzido do nome): `madeira`, `madeira_laqueada`,
+- `--nome` vira o nome do material (`IM_<nome>`). `--tipo` (padrão `auto`, deduzido do nome): `madeira`, `madeira_laqueada`, `mdf_fosco` (MDF/BP unicolor fosco, rug 0.55–0.68),
   `marmore`, `granito`, `pedra`, `concreto`, `tijolo`, `ceramica`, `metal`, `metal_polido`, `tecido`, `couro`, `cortica`, `generico`.
   O tipo define faixa de rugosidade, IOR, metal, relevo e extras (SSS no mármore, sheen no tecido).
 - `--tamanho-cm` = **largura real que a imagem inteira cobre**, em cm. Se o usuário não souber, use o padrão do tipo e avise

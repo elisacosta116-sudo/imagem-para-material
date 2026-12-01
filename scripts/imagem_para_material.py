@@ -22,6 +22,8 @@ MS_DIR_PADRAO = os.environ.get("IMAGEM_MATERIAL_SAIDA") or os.path.join(os.path.
 TIPOS = {
     "madeira_laqueada": dict(rug=(0.10, 0.25), ior=1.5, metal=0, bump=0.3, tam=100, sss=0.0, sheen=0.0,
                              kw="laca laqueado laqueada lacquer verniz gloss"),
+    "mdf_fosco": dict(rug=(0.55, 0.68), ior=1.5, metal=0, bump=0.25, tam=30, sss=0.0, sheen=0.0,
+                      kw="fosco matte melamina melaminico bp unicolor"),
     "madeira":   dict(rug=(0.38, 0.68), ior=1.5, metal=0, bump=0.8, tam=100, sss=0.0, sheen=0.0,
                       kw="madeira wood carvalho oak nogueira walnut mdf pinho pine freijo ipe teca teak ripado compensado"),
     "marmore":   dict(rug=(0.04, 0.16), ior=1.56, metal=0, bump=0.15, tam=120, sss=0.12, sheen=0.0,

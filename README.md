@@ -37,7 +37,7 @@ python scripts\imagem_para_material.py ladrilho.webp --nome "Ladrilho hidraulico
 python scripts\ajustar_ladrilho.py "<saída>\Materiais_Corona\Ladrilho_hidraulico" Ladrilho_hidraulico 2
 ```
 
-Principais opções: `--tipo` (madeira, madeira_laqueada, marmore, granito, pedra, concreto, tijolo, ceramica, metal,
+Principais opções: `--tipo` (madeira, madeira_laqueada, mdf_fosco, marmore, granito, pedra, concreto, tijolo, ceramica, metal,
 metal_polido, tecido, veludo, couro, cortica, generico), `--tamanho-cm`, `--periodo auto`, `--recorte x0,y0,x1,y1`,
 `--sem-tile`, `--delight 0..1`, `--bump`, `--max-px`.
 
