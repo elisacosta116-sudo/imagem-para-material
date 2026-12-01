@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6472"/>
+    </marker>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6efe6"/><stop offset="1" stop-color="#efe4d6"/></linearGradient>
+  </defs>
+  <rect width="1200" height="640" rx="18" fill="#ffffff"/>
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#1f2430">Imagem → Material Corona</text>
+  <text x="40" y="80" font-size="15" fill="#5b6472">Da foto ao CoronaPhysicalMtl pronto no 3ds Max, em uma linha de comando</text>
+
+  <!-- etapa 1 -->
+  <g transform="translate(40,120)">
+    <rect width="200" height="150" rx="12" fill="url(#g1)" stroke="#d9c8b4"/>
+    <text x="16" y="30" font-size="13" font-weight="700" fill="#a0612b">1 · ENTRADA</text>
+    <text x="16" y="58" font-size="15" fill="#1f2430">Foto, arquivo ou</text>
+    <text x="16" y="78" font-size="15" fill="#1f2430">URL direta de imagem</text>
+    <text x="16" y="108" font-size="12" fill="#5b6472">--recorte para pegar só</text>
+    <text x="16" y="126" font-size="12" fill="#5b6472">a área do material</text>
+  </g>
+  <!-- etapa 2 -->
+  <g transform="translate(290,120)">
+    <rect width="200" height="150" rx="12" fill="#eef3fa" stroke="#c4d3e8"/>
+    <text x="16" y="30" font-size="13" font-weight="700" fill="#2f5d9a">2 · LIMPEZA</text>
+    <text x="16" y="58" font-size="15" fill="#1f2430">Remove luz e</text>
+    <text x="16" y="78" font-size="15" fill="#1f2430">sombra da foto</text>
+    <text x="16" y="108" font-size="12" fill="#5b6472">delight de baixa frequência</text>
+    <text x="16" y="126" font-size="12" fill="#5b6472">+ piso de albedo</text>
+  </g>
+  <!-- etapa 3 -->
+  <g transform="translate(540,120)">
+    <rect width="250" height="150" rx="12" fill="#eef7f1" stroke="#bfdcc9"/>
+    <text x="16" y="30" font-size="13" font-weight="700" fill="#2e7a4b">3 · REPETIÇÃO SEM EMENDA</text>
+    <text x="16" y="58" font-size="15" fill="#1f2430">Textura livre: mistura</text>
+    <text x="16" y="78" font-size="15" fill="#1f2430">das bordas</text>
+    <text x="16" y="108" font-size="12" fill="#5b6472">Padrão (azulejo, papel de parede):</text>
+    <text x="16" y="126" font-size="12" fill="#5b6472">--periodo auto acha e faz a média</text>
+  </g>
+  <!-- etapa 4 -->
+  <g transform="translate(840,120)">
+    <rect width="320" height="150" rx="12" fill="#f5f0fa" stroke="#d6c7e8"/>
+    <text x="16" y="30" font-size="13" font-weight="700" fill="#6a3fa0">4 · MAPAS PBR</text>
+    <g font-size="12" fill="#1f2430">
+      <rect x="16" y="48" width="56" height="56" rx="6" fill="#c9b79c"/><text x="16" y="124">cor (sRGB)</text>
+      <rect x="90" y="48" width="56" height="56" rx="6" fill="#6b6b6b"/><text x="90" y="124">rugosidade</text>
+      <rect x="164" y="48" width="56" height="56" rx="6" fill="#8080ff"/><text x="164" y="124">normal</text>
+      <rect x="238" y="48" width="56" height="56" rx="6" fill="#d9d9d9"/><text x="238" y="124">altura</text>
+    </g>
+  </g>
+
+  <path d="M240,195 H286" stroke="#5b6472" stroke-width="2" marker-end="url(#seta)"/>
+  <path d="M490,195 H536" stroke="#5b6472" stroke-width="2" marker-end="url(#seta)"/>
+  <path d="M790,195 H836" stroke="#5b6472" stroke-width="2" marker-end="url(#seta)"/>
+  <path d="M1000,270 V316 H600 V352" fill="none" stroke="#5b6472" stroke-width="2" marker-end="url(#seta)"/>
+
+  <!-- tipo -->
+  <g transform="translate(40,356)">
+    <rect width="360" height="170" rx="12" fill="#fbfbfc" stroke="#dde1e7"/>
+    <text x="16" y="30" font-size="13" font-weight="700" fill="#5b6472">PRESET POR TIPO (--tipo)</text>
+    <g font-size="13" fill="#1f2430">
+      <text x="16" y="58">madeira · marmore · granito · pedra</text>
+      <text x="16" y="80">concreto · tijolo · ceramica · couro</text>
+      <text x="16" y="102">metal · metal_polido · tecido · veludo</text>
+    </g>
+    <text x="16" y="134" font-size="12" fill="#5b6472">define faixa de rugosidade, IOR, metal,</text>
+    <text x="16" y="152" font-size="12" fill="#5b6472">relevo, SSS (mármore) e sheen (tecido)</text>
+  </g>
+  <path d="M400,440 H446" stroke="#5b6472" stroke-width="2" marker-end="url(#seta)"/>
+
+  <!-- saida -->
+  <g transform="translate(450,356)">
+    <rect width="300" height="170" rx="12" fill="#1f2430"/>
+    <text x="16" y="30" font-size="13" font-weight="700" fill="#f3b562">5 · SCRIPT .ms</text>
+    <g font-family="Consolas, monospace" font-size="12" fill="#e6e9ef">
+      <text x="16" y="58">CoronaPhysicalMtl</text>
+      <text x="16" y="78">  baseTexmap  ← cor</text>
+      <text x="16" y="98">  baseRoughnessTexmap ← rug.</text>
+      <text x="16" y="118">  CoronaNormal (flipGreen)</text>
+      <text x="16" y="138">  escala real em cm</text>
+    </g>
+  </g>
+  <path d="M750,440 H796" stroke="#5b6472" stroke-width="2" marker-end="url(#seta)"/>
+
+  <!-- max -->
+  <g transform="translate(800,356)">
+    <rect width="360" height="170" rx="12" fill="url(#g1)" stroke="#d9c8b4"/>
+    <text x="16" y="30" font-size="13" font-weight="700" fill="#a0612b">6 · NO 3DS MAX</text>
+    <text x="16" y="58" font-size="15" fill="#1f2430">Selecione objetos → Run Script</text>
+    <text x="16" y="84" font-size="13" fill="#5b6472">aplica o material + UVW real-world</text>
+    <text x="16" y="104" font-size="13" fill="#5b6472">deixa no slot ativo do Material Editor</text>
+    <text x="16" y="124" font-size="13" fill="#5b6472">salva biblioteca .mat · Ctrl+Z desfaz</text>
+    <text x="16" y="150" font-size="12" fill="#2e7a4b">prévia opcional em Corona sem interface</text>
+  </g>
+
+  <text x="40" y="590" font-size="13" fill="#5b6472">Conferência: a ferramenta gera uma prancha (cor repetida 2×2 + mapas) para achar emendas antes de levar ao Max.</text>
+  <text x="40" y="612" font-size="13" fill="#5b6472">Corona Renderer 15 · 3ds Max 2027 · Python (Pillow, numpy, scipy)</text>
+</svg>
